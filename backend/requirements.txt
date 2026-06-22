@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+gqlalchemy
+openai
+python-dotenv
+pandas
+python-multipart
